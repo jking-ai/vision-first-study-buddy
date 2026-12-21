@@ -1,5 +1,9 @@
 # Vision-First Study Buddy
 
+![Status: Deprecated](https://img.shields.io/badge/status-deprecated%20%C2%B7%202026--12--20-lightgrey)
+
+> **Deprecated on December 20, 2026.** This experiment is no longer maintained, and its hosted demo has been shut down. It was built on LLM models that newer releases have since replaced. The code stays here for reference. Write-up: https://labs.jking.ai/projects/vision-first-study-buddy (Talking Tutor: https://labs.jking.ai/projects/talking-tutor)
+
 **One-line summary:** A multimodal study tool that consumes hand-written notes, whiteboard photos, PDFs, and epubs -- then generates personalized study guides and quizzes using Gemini's native vision and long-context capabilities.
 
 ---
@@ -42,8 +46,8 @@ Students accumulate study materials in many formats -- handwritten lecture notes
 4. **Quiz Quality:** Generated quizzes produce questions at multiple difficulty levels (recall, comprehension, application) that are answerable from the source material.
 5. **Multi-Format Support:** The system accepts JPEG/PNG images, PDF documents, and epub files without requiring format-specific user actions.
 6. **Mobile Usability:** The camera capture feature works on iOS Safari and Android Chrome, allowing students to snap and upload notes in under 5 seconds.
-7. **Deployable:** The backend runs on Cloud Run and the frontend is hosted on Firebase Hosting, both accessible via public URLs.
-8. **Portfolio-Ready:** The project README, architecture docs, and live demo clearly communicate the multimodal engineering decisions to a technical reviewer.
+7. **Deployable:** The backend is built for Cloud Run and the frontend for Firebase Hosting.
+8. **Portfolio-Ready:** The project README and architecture docs clearly communicate the multimodal engineering decisions to a technical reviewer.
 9. **Talking Tutor:** Say your answers out loud. The tutor asks questions from your study guide, replies with spoken feedback, and records a scored result in quiz history. Powered by the Gemini Live API.
 
 ## Documentation
