@@ -165,7 +165,7 @@
 - [x] All error states display user-friendly messages with retry/dismiss options
 - [x] Empty states (no materials uploaded) show helpful onboarding messages with icons and CTAs
 - [x] Print styles for study guides (hide nav, expand accordions)
-- [ ] `README.md` is updated with live demo links, screenshots, setup instructions, and a "Technical Highlights" section
+- [ ] `README.md` is updated with screenshots, setup instructions, and a "Technical Highlights" section
 - [x] Planning docs (milestones.md) updated to reflect implementation status
 - [x] Code includes JSDoc comments on all hooks and components
 
